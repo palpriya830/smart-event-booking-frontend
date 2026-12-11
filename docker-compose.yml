@@ -1,0 +1,12 @@
+services:
+  frontend:
+    build: .
+    container_name: event-frontend
+    ports:
+      - "5173:80"
+    networks:
+      - event-network
+
+networks:
+  event-network:
+    external: true
